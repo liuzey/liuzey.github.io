@@ -19,10 +19,10 @@ News
 ======
 
 * *Nov 2026*. Our paper "PhantomSeal: Proactive Deepfakes Defense with Identity/Context Protection and Forensic Tracing" received the **[Distinguished Artifact Award](https://www.sigsac.org/ccs/CCS2026/program/awards.html)** at ACM CCS 2026. Congrats to Liangqin and the team!
-* *Sep 2026*. Our paper "An LLM-Enabled End-to-End Attack Pipeline Against Speech-Based Machine Translation" appeared at ESORICS 2026. Congrats to Junyi!
+* *Sep 2026*. Our paper "An LLM-Enabled End-to-End Attack Pipeline Against Speech-Based Machine Translation" has been accepted to ESORICS 2026. Congrats to Junyi!
 * *Aug 2026*. Our paper "Presto: Efficient, Training-Free, and Open-World Object Placement via Imaginary Search" has been accepted to ICONIP 2026. Congrats to Weixuan, Shang, and Hanyu!
 * *Jun 2026*. Our paper "LymphNode: A Plug-and-Play Access Control Method for Deep Neural Networks" appeared at IEEE/IFIP DSN 2026. Our [artifact](https://doi.org/10.5281/zenodo.19177433) also received the Code Reviewed and Dataset Reviewed badges. Congrats to Hanyu and Shang!
-* *Feb 2026*. Our preprint "ShallowJail: Steering Jailbreaks against Large Language Models" is [available](https://arxiv.org/abs/2602.07107). Congrats to Shang and Hanyu!
+* *Feb 2026*. Our preprint "ShallowJail: Steering Jailbreaks against Large Language Models" is [available](https://arxiv.org/abs/2602.07107).
 * *Oct 2025*. Our paper "SnifferDog: Comprehensively Learning Heterogeneous Features of Network Traffic to Identify Malicious Flows" has been published in IEEE Transactions on Information Forensics and Security (TIFS). Congrats to Xi and the team!
 * *Jul 2025*. Our paper "Two Birds with One Stone: Multi-task Detection and Attribution of LLM-Generated Text" appeared at SecureComm 2025. Congrats to Zixin, Youssef, and Shang!
 * *Jun 2024*. Our paper "The Adversarial AI-Art: Understanding, Generation, Detection, and Benchmarking" has been accepted to ESORICS 2024. Congrats to Yuying!
